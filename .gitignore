@@ -1,0 +1,12 @@
+build/
+dist/
+.DS_Store
+*.xcuserstate
+
+# .NET / Windows 编译产物
+bin/
+obj/
+publish/
+selftest-out/
+*.user
+*.pdb
